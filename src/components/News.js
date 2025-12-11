@@ -36,7 +36,7 @@ const News = (props) => {
 
   return (
     <>
-      <h1 className="text-center">News Reports</h1>
+      <h1 className="text-center">News</h1>
       {loading && <Spinner />}
 
       <InfiniteScroll
